@@ -20,10 +20,6 @@ The system evaluates whether a selected crop is suitable for a particular farmin
 - [Running the Application](#-running-the-application)
 - [Sample Workflow](#-sample-workflow)
 - [Generated Reports](#-generated-reports)
-- [Data Sources](#-data-sources)
-- [Limitations](#-limitations)
-- [Future Improvements](#-future-improvements)
-- [Author](#-author)
 
 ---
 
@@ -404,20 +400,6 @@ The PDF uses a structured layout with blue headings, black body text, and automa
 If PDF generation fails, the application retains a text report as a backup.
 
 ---
-
-## 📚 Data Sources
-
-The project incorporates crop requirement references and historical weather datasets.
-
-### Crop Requirements
-
-Agricultural crop requirement references are recorded directly in `crop_requirements.csv`.
-
-Sources include:
-
-- [FAO Ecocrop Database](https://ecocrop.apps.fao.org/ecocrop/srv/en/home)
-- [Food and Agriculture Organization (FAO)](https://www.fao.org/)
-
 ### Historical Weather Data
 
 The location-specific CSV files contain historical daily weather information, including:
